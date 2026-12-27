@@ -1,8 +1,8 @@
 {
-  "versionCode": 2026122622,
-  "versionName": "1.0.34",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "sha256": "6b531bb0d2c0b3685b2b385589a9acddabe6222bda59537636a2508c3b5b72f9",
-  "size": 90625,
-  "notes": "Back, Home and Recents buttons now work on the lock screen."
+  "notes": "Swipe or long-press hidden notifications to dismiss them in Private.",
+  "sha256": "0b7a1549767d63301f46619ec8a358381aafb03b9fb32f1415b7b49e03d8bfdd",
+  "size": 94721,
+  "versionCode": 2026122623,
+  "versionName": "1.0.35"
 }
