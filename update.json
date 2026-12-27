@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Lock screen now shows only its own Back, Home and Recents buttons.",
-  "sha256": "2ddcd01bd9655ec9519add0e90db9a9c9d0ab53b46a36715cc47b1a1b061e4ab",
+  "notes": "Removed the ✕ from the lock screen; use Back instead.",
+  "sha256": "e32e093de56513c0546be30b5fc6931c53e1005aa7f58ede9af5a5c4f6985ee1",
   "size": 94721,
-  "versionCode": 2026122625,
-  "versionName": "1.0.37"
+  "versionCode": 2026122626,
+  "versionName": "1.0.38"
 }
