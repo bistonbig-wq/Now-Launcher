@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Removed the ✕ from the lock screen; use Back instead.",
-  "sha256": "e32e093de56513c0546be30b5fc6931c53e1005aa7f58ede9af5a5c4f6985ee1",
-  "size": 94721,
-  "versionCode": 2026122626,
-  "versionName": "1.0.38"
+  "notes": "Fixed: lock screen no longer appears during updates.",
+  "sha256": "7ac245422fb2525f8bba40537c7cc99e71336f1b2303d3bbc05d8a0edda83552",
+  "size": 94990,
+  "versionCode": 2026122627,
+  "versionName": "1.0.39"
 }
