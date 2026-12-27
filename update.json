@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Fixed update installation.",
-  "sha256": "ff0b8bb9f5e2a6103bf5c06c42b1b09fc37f6a2628af9d94f0e28a83fed0c3c0",
-  "size": 94721,
-  "versionCode": 2026122628,
-  "versionName": "1.0.40"
+  "notes": "Weather app added. Show or hide Zmanim and Weather in Settings.",
+  "sha256": "960497e46298aacab4760ac6a1d06e88615ebc404dc728afb37894d185689493",
+  "size": 102913,
+  "versionCode": 2026122629,
+  "versionName": "1.0.41"
 }
