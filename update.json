@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Fixed: lock screen no longer appears during updates.",
-  "sha256": "7ac245422fb2525f8bba40537c7cc99e71336f1b2303d3bbc05d8a0edda83552",
-  "size": 94990,
-  "versionCode": 2026122627,
-  "versionName": "1.0.39"
+  "notes": "Fixed update installation.",
+  "sha256": "ff0b8bb9f5e2a6103bf5c06c42b1b09fc37f6a2628af9d94f0e28a83fed0c3c0",
+  "size": 94721,
+  "versionCode": 2026122628,
+  "versionName": "1.0.40"
 }
