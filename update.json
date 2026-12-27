@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Weather app added. Show or hide Zmanim and Weather in Settings.",
-  "sha256": "960497e46298aacab4760ac6a1d06e88615ebc404dc728afb37894d185689493",
-  "size": 102913,
-  "versionCode": 2026122629,
-  "versionName": "1.0.41"
+  "notes": "Weather app added. Show or hide Zmanim and Weather in Settings. Long-press apps in Private to rearrange them.",
+  "sha256": "2be639f143c4b9791661b35d77851cf54d8ac59c9ed1ce22e7e7e322100017ba",
+  "size": 98793,
+  "versionCode": 2026122630,
+  "versionName": "1.0.42"
 }
