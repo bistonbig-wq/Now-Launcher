@@ -1,8 +1,8 @@
 {
-  "versionCode": 2026122521,
-  "versionName": "1.0.33",
+  "versionCode": 2026122622,
+  "versionName": "1.0.34",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "sha256": "2450c85709d57b2efa1b54d999d40d7fde026ba79b93fe50a2fba42d9e623197",
-  "size": 86529,
-  "notes": "Fixed: ✕ on the lock screen now returns to the previous app more reliably."
+  "sha256": "6b531bb0d2c0b3685b2b385589a9acddabe6222bda59537636a2508c3b5b72f9",
+  "size": 90625,
+  "notes": "Back, Home and Recents buttons now work on the lock screen."
 }
