@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Add your own URL shortcuts in Private. Muse is now a shortcut there.",
-  "sha256": "db4b5bb271cc156b28e23f078603409aae77439d95d6c3358847649e1c7b4814",
-  "size": 107009,
-  "versionCode": 2026122632,
-  "versionName": "1.0.44"
+  "notes": "Language setting added: English, Hebrew and Yiddish for the whole app.",
+  "sha256": "5f817e022fb5f78b5c2519159fe38eb0bd47ffb50eff4a5a09c7c70943948c0f",
+  "size": 119297,
+  "versionCode": 2026122633,
+  "versionName": "1.0.45"
 }
