@@ -1,7 +1,7 @@
-# Now-luncher
+# Now-Launcher
 
 Public update files for the **Now Launcher** Android app
-(source code lives in the private `Now-luncher2` repo).
+(source code lives in the private `Now-Launcher2` repo).
 This repo is public so phones can fetch these files without a token.
 דא ליגן די אפדעיט פיילס פארן לאנטשער — דער טעלעפאן נעמט זיי פון דא אליין.
 
@@ -11,14 +11,14 @@ This repo is public so phones can fetch these files without a token.
   {
     "versionCode": 1005,
     "versionName": "1.0.5",
-    "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk",
+    "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk",
     "notes": "What changed / וואס איז ניי"
   }
   ```
   The launcher offers a one-tap update only when `versionCode` is
   higher than the version installed on the phone.
 - `NowLauncher.apk` — the newest APK (published by CI when the
-  `PUBLIC_REPO_TOKEN` secret is set in `Now-luncher2`, or uploaded
+  `PUBLIC_REPO_TOKEN` secret is set in `Now-Launcher2`, or uploaded
   manually).
 - `remote-config.json` — a message shown on the launcher home screen,
   no new APK needed:
