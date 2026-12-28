@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
-  "notes": "Fixed: lock screen buttons respond again.",
-  "sha256": "edbf4edd9a425ff84d3b1700e4295512f9954d0aa54452199512d576933c4817",
-  "size": 144749,
-  "versionCode": 2026122808,
-  "versionName": "1.0.53"
+  "notes": "Faster exit from the lock screen.",
+  "sha256": "2a6aaef60464e84df3fffdbc7700e70bb7f80705cbe8a5e734ca7bbd632f2600",
+  "size": 144732,
+  "versionCode": 2026122809,
+  "versionName": "1.0.54"
 }
