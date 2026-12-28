@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
-  "notes": "Welcome guide: optional name so we can say hello.",
-  "sha256": "9c5cdd091e3b83fc6045cb96723046195bad234e703e56fd47695c4612e91f6e",
+  "notes": "Name and email in the guide now send without an extra message.",
+  "sha256": "31e0c6675921fa5d30265f492de254529a3123e5b500c40b18154e4b97e09ea8",
   "size": 152917,
-  "versionCode": 2026122813,
-  "versionName": "1.0.58"
+  "versionCode": 2026122814,
+  "versionName": "1.0.59"
 }
