@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Weather: tap an hour or a day for rain and snow amounts and more details.",
-  "sha256": "88e3f10c17931815a7aac6e711d783935e1c37b3438303a5aaed77b7575fb88d",
-  "size": 127465,
-  "versionCode": 2026122803,
-  "versionName": "1.0.48"
+  "notes": "Welcome guide on first open, and a new Now Launcher logo.",
+  "sha256": "49935b938f842474fdffa19e50be442c9d9e600943de8d20554bbbe362f77e29",
+  "size": 144749,
+  "versionCode": 2026122804,
+  "versionName": "1.0.49"
 }
