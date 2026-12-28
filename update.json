@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
-  "notes": "Private page redesigned: beautiful and practical.",
-  "sha256": "53e5519a2352b6002df388a39d8efe4467d9962ddc1b2728400f308cc0438d7a",
-  "size": 148821,
-  "versionCode": 2026122812,
-  "versionName": "1.0.57"
+  "notes": "Welcome guide: optional name so we can say hello.",
+  "sha256": "9c5cdd091e3b83fc6045cb96723046195bad234e703e56fd47695c4612e91f6e",
+  "size": 152917,
+  "versionCode": 2026122813,
+  "versionName": "1.0.58"
 }
