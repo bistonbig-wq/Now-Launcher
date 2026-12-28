@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Brightness setting in Display: brighter than the system setting, and extra dark below the minimum.",
-  "sha256": "759c286abd9b4da714ee164003e06e1ed3f35b10ea3c72728cdfefca4d82f2c8",
+  "notes": "Message us chat added in Private: ask questions or report a problem.",
+  "sha256": "813815fab4b76d87cb70ffdce25e8be7f9474b9d38890ca1df642ad40cd82599",
   "size": 123369,
-  "versionCode": 2026122801,
-  "versionName": "1.0.46"
+  "versionCode": 2026122802,
+  "versionName": "1.0.47"
 }
