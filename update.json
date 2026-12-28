@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Message us chat added in Private: ask questions or report a problem.",
-  "sha256": "813815fab4b76d87cb70ffdce25e8be7f9474b9d38890ca1df642ad40cd82599",
-  "size": 123369,
-  "versionCode": 2026122802,
-  "versionName": "1.0.47"
+  "notes": "Weather: tap an hour or a day for rain and snow amounts and more details.",
+  "sha256": "88e3f10c17931815a7aac6e711d783935e1c37b3438303a5aaed77b7575fb88d",
+  "size": 127465,
+  "versionCode": 2026122803,
+  "versionName": "1.0.48"
 }
