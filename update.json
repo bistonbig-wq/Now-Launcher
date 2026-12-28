@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
-  "notes": "Fixed: the Back, Home and Recents buttons on the lock screen now respond reliably.",
-  "sha256": "e896ed8bf2d82d450e8433e5e422fbaf2e16ca986ab73f7408ce6369f3798bfa",
-  "size": 140629,
-  "versionCode": 2026122807,
-  "versionName": "1.0.52"
+  "notes": "Fixed: lock screen buttons respond again.",
+  "sha256": "edbf4edd9a425ff84d3b1700e4295512f9954d0aa54452199512d576933c4817",
+  "size": 144749,
+  "versionCode": 2026122808,
+  "versionName": "1.0.53"
 }
