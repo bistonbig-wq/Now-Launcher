@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
-  "notes": "Faster exit from the lock screen.",
-  "sha256": "2a6aaef60464e84df3fffdbc7700e70bb7f80705cbe8a5e734ca7bbd632f2600",
-  "size": 144732,
-  "versionCode": 2026122809,
-  "versionName": "1.0.54"
+  "notes": "Lock strength setting: choose how long apps stay unlocked. Calculator and Private page redesigned.",
+  "sha256": "d64eb123fc560f480ccac61f75d727d045d3653f0f16b2a84247330c79ebac05",
+  "size": 148821,
+  "versionCode": 2026122810,
+  "versionName": "1.0.55"
 }
