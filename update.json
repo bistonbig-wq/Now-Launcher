@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
-  "notes": "Lock strength setting: choose how long apps stay unlocked. Calculator and Private page redesigned.",
-  "sha256": "d64eb123fc560f480ccac61f75d727d045d3653f0f16b2a84247330c79ebac05",
+  "notes": "Fixed: Lock strength choices now show properly. Old calculator design restored.",
+  "sha256": "c377e95e36601fc6b4b72ed83d6778396e7356a7e0ef7a0d78a7e2abdccd9f49",
   "size": 148821,
-  "versionCode": 2026122810,
-  "versionName": "1.0.55"
+  "versionCode": 2026122811,
+  "versionName": "1.0.56"
 }
