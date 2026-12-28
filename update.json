@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Language setting added: English, Hebrew and Yiddish for the whole app.",
-  "sha256": "5f817e022fb5f78b5c2519159fe38eb0bd47ffb50eff4a5a09c7c70943948c0f",
-  "size": 119297,
-  "versionCode": 2026122633,
-  "versionName": "1.0.45"
+  "notes": "Brightness setting in Display: brighter than the system setting, and extra dark below the minimum.",
+  "sha256": "759c286abd9b4da714ee164003e06e1ed3f35b10ea3c72728cdfefca4d82f2c8",
+  "size": 123369,
+  "versionCode": 2026122801,
+  "versionName": "1.0.46"
 }
