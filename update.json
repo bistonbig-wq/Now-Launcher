@@ -1,8 +1,8 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Welcome guide on first open, and a new Now Launcher logo.",
-  "sha256": "49935b938f842474fdffa19e50be442c9d9e600943de8d20554bbbe362f77e29",
-  "size": 144749,
-  "versionCode": 2026122804,
-  "versionName": "1.0.49"
+  "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
+  "notes": "Welcome guide for everyone, and a new home for updates.",
+  "sha256": "4be730b748d3426bbb0986a8ad6a745a0b3313ecd213c067a12f5ff25f8943fc",
+  "size": 140629,
+  "versionCode": 2026122805,
+  "versionName": "1.0.50"
 }
