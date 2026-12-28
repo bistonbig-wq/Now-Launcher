@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
-  "notes": "Updated welcome guide with PIN setup steps.",
-  "sha256": "f8629f18781b3c5f053ded88798725c7dfc00ddfb157757774d09937c8a990fc",
+  "notes": "Fixed: the Back, Home and Recents buttons on the lock screen now respond reliably.",
+  "sha256": "e896ed8bf2d82d450e8433e5e422fbaf2e16ca986ab73f7408ce6369f3798bfa",
   "size": 140629,
-  "versionCode": 2026122806,
-  "versionName": "1.0.51"
+  "versionCode": 2026122807,
+  "versionName": "1.0.52"
 }
