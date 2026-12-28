@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
-  "notes": "Fixed: Lock strength choices now show properly. Old calculator design restored.",
-  "sha256": "c377e95e36601fc6b4b72ed83d6778396e7356a7e0ef7a0d78a7e2abdccd9f49",
+  "notes": "Private page redesigned: beautiful and practical.",
+  "sha256": "53e5519a2352b6002df388a39d8efe4467d9962ddc1b2728400f308cc0438d7a",
   "size": 148821,
-  "versionCode": 2026122811,
-  "versionName": "1.0.56"
+  "versionCode": 2026122812,
+  "versionName": "1.0.57"
 }
