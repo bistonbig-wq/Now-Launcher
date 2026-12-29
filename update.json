@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
-  "notes": "Small improvements and fixes.",
-  "sha256": "0c269d4bb0ab13fe51bb9189906592c3e0985548ba76c989f24c251e36b4e160",
-  "size": 152941,
-  "versionCode": 2026122901,
-  "versionName": "1.0.60"
+  "notes": "Shortcuts now open inside the app.",
+  "sha256": "8c5927e917ef0a2cd5fa38abd46f6e766aa30356e2812fd202d5b6a55a72b158",
+  "size": 161133,
+  "versionCode": 2026122902,
+  "versionName": "1.0.61"
 }
