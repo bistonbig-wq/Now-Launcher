@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
-  "notes": "New setting: keep shortcuts on their own website.",
-  "sha256": "91c60ba298dbcc4957f45333c245068d921e0c8af80c5c485aa1d5e959112cf8",
-  "size": 161133,
-  "versionCode": 2026122903,
-  "versionName": "1.0.62"
+  "notes": "Shortcuts now show each website's icon.",
+  "sha256": "90a6da77e6c11c77ac7061dc7a53ba11617459f1752d6610ea083cf227bba14b",
+  "size": 165229,
+  "versionCode": 2026122904,
+  "versionName": "1.0.63"
 }
