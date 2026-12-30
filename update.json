@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
-  "notes": "Shortcuts now show each website's icon.",
-  "sha256": "90a6da77e6c11c77ac7061dc7a53ba11617459f1752d6610ea083cf227bba14b",
-  "size": 165229,
-  "versionCode": 2026122904,
-  "versionName": "1.0.63"
+  "notes": "Each shortcut: choose home screen or inside only, and block other websites per shortcut.",
+  "sha256": "cc49a3d8960ea1b4d8538c9ff1acf47de164f9cd22d29af502c24578dcef0823",
+  "size": 169325,
+  "versionCode": 2026123001,
+  "versionName": "1.0.64"
 }
