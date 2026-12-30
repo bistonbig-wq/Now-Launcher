@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
-  "notes": "Shortcuts now live only in the Shortcuts settings page in Private.",
-  "sha256": "37002ba4bf2adb2c050f3010839804a4ae630943a842309d60d76ac393f116ac",
-  "size": 169325,
-  "versionCode": 2026123003,
-  "versionName": "1.0.66"
+  "notes": "Private reorganized: Settings and About buttons at the bottom.",
+  "sha256": "f0500a5dc691814ae97251048ece48634736ff02d3fb6e9fc55b4135c463c746",
+  "size": 173421,
+  "versionCode": 2026123004,
+  "versionName": "1.0.67"
 }
