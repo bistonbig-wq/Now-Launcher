@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
-  "notes": "Each shortcut: choose home screen or inside only, and block other websites per shortcut.",
-  "sha256": "cc49a3d8960ea1b4d8538c9ff1acf47de164f9cd22d29af502c24578dcef0823",
-  "size": 169325,
-  "versionCode": 2026123001,
-  "versionName": "1.0.64"
+  "notes": "Home-screen shortcuts now appear in Recent apps like a normal app.",
+  "sha256": "323ba22f8783dc5b3166cd5ee7803d2a76d7dbd92a8dc0062151ecf1b796d262",
+  "size": 173421,
+  "versionCode": 2026123002,
+  "versionName": "1.0.65"
 }
