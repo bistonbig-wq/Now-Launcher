@@ -1,8 +1,8 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-Launcher/main/NowLauncher.apk.b64",
-  "notes": "Private reorganized: Settings and About buttons at the bottom.",
-  "sha256": "f0500a5dc691814ae97251048ece48634736ff02d3fb6e9fc55b4135c463c746",
+  "notes": "Private lock pill counts down live; tap it to change lock strength.",
+  "sha256": "ac2c2755b07a160709245fff1557fee6d2dea62149d8bf6d8f223c2a12295788",
   "size": 173421,
-  "versionCode": 2026123004,
-  "versionName": "1.0.67"
+  "versionCode": 2027010101,
+  "versionName": "1.0.68"
 }
